@@ -33,6 +33,30 @@ and development research in Africa.
 - Strengthen my capacity to conduct climate policy research.
 - Connect international climate governance with African development priorities.
 - Develop professional competencies relevant to international organisations.
+- ## 2.1 Pre-Course Knowledge Assessment
+
+**Assessment Date:** 16 December 2026
+**Assessment Method:** Independent self-assessment without reference materials
+
+| Knowledge Area | Initial Score | Final Score |
+|---|---|---|
+| International climate agreements | 1/5 | Pending |
+| Purpose and functions of COP | 1/5 | Pending |
+| Climate negotiation procedures | 1/5 | Pending |
+| Mitigation, adaptation and loss and damage | 1/5 | Pending |
+| Climate governance and industrial development | 1/5 | Pending |
+
+## 2.2 Initial Personal Reflection
+
+Although my academic research focuses on industrialisation,
+carbon emissions and environmental economics, I currently
+have limited understanding of the institutional and procedural
+dimensions of international climate governance.
+
+Through this course, I intend to bridge the gap between my
+quantitative economic research and the international policy
+processes that influence climate action, environmental
+regulation and sustainable development in Africa.
 
 ## 3. Course Progress
 
