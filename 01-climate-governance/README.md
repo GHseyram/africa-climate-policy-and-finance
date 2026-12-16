@@ -95,22 +95,6 @@ This independent educational and research project does not represent
 the official position of the Government of Ghana, the UNFCCC
 Secretariat or any other international organisation.
 
-Step 3 — Commit changes
-Use this commit message:
-Create Project 01 climate governance directory and research roadmap
 
-Select Commit directly to the main branch and click Commit changes.
-Step 4 — Our planned directory structure
-Once committed, we will progressively develop the following structure.
-01-climate-governance/
-├── README.md
-├── 01-concept-note/
-├── 02-learning-journal/
-├── 03-climate-agreements/
-├── 04-institutional-framework/
-├── 05-cop-decision-analysis/
-├── 06-negotiation-simulation/
-├── 07-ghana-case-study/
-├── 08-policy-brief/
-├── 09-final-report/
-└── 10-learning-reflection/
+
+
