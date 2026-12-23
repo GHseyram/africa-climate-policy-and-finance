@@ -26,7 +26,11 @@ implementation of climate agreements.
 
 ## 3. Comparative Climate Governance Framework
 
-![Comparative Climate Governance](comparative_governance.svg)
+<p align="center">
+  <img src="./comparative_governance.png"
+       alt="Comparative Climate Governance Framework"
+       width="100%">
+</p>
 
 **Figure 1.** Comparative institutional architecture of the COP,
 CMP and CMA.
