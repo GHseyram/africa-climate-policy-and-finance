@@ -58,6 +58,26 @@ international agreements.
 These arrangements have implications for negotiating capacity,
 institutional coordination and resource allocation, particularly
 for developing countries with limited technical and financial resources.
+## Interactive Python Research Notebook
+
+The accompanying Python notebook demonstrates the application
+of computational methods to international climate governance,
+institutional capacity and financial resource allocation.
+
+### Analytical Components
+
+- Negotiation capacity simulation
+- Delegation size and session coverage
+- Financial modelling and budget constraints
+- Cost-effectiveness analysis
+- Resource allocation optimisation
+- Institutional governance diagrams
+
+### Access the Notebook
+
+[View Python Notebook](climate-governance-workshop.ipynb)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/GHseyram/africa-climate-policy-and-finance/blob/main/01-climate-governance/04-institutional-framework/climate-governance-workshop.ipynb)
 
 ## 4. Research Resources
 
