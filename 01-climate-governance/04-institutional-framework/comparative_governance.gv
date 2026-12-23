@@ -1,0 +1,30 @@
+digraph Comparative_Governance {
+	bgcolor=white dpi=120 fontcolor="#16324F" fontname="DejaVu Sans Bold" fontsize=22 label="COMPARATIVE CLIMATE GOVERNANCE FRAMEWORK" labelloc=t nodesep=0.6 pad=0.5 rankdir=TB ranksep=0.7
+	node [fontname="DejaVu Sans" fontsize=12 margin="0.20,0.15" penwidth=1.5 shape=box style="rounded,filled"]
+	edge [arrowsize=0.8 color="#64748B" penwidth=1.5]
+	A [label="UN Climate Change Conference" color="#16324F" fillcolor="#16324F" fontcolor=white]
+	COP [label="COP
+UNFCCC | Article 7" color="#16324F" fillcolor="#16324F" fontcolor=white]
+	COP_details [label="First meeting
+Berlin, 1995
+
+Convention implementation" color="#16324F" fillcolor="#F1F5F9" fontcolor="#16324F"]
+	A -> COP
+	COP -> COP_details
+	CMP [label="CMP
+Kyoto Protocol | Article 13" color="#2878B5" fillcolor="#2878B5" fontcolor=white]
+	CMP_details [label="First meeting
+Montreal, 2005
+
+Kyoto commitments" color="#2878B5" fillcolor="#F1F5F9" fontcolor="#16324F"]
+	A -> CMP
+	CMP -> CMP_details
+	CMA [label="CMA
+Paris Agreement | Article 16" color="#16856B" fillcolor="#16856B" fontcolor=white]
+	CMA_details [label="First meeting
+Marrakech, 2016
+
+Paris Agreement implementation" color="#16856B" fillcolor="#F1F5F9" fontcolor="#16324F"]
+	A -> CMA
+	CMA -> CMA_details
+}

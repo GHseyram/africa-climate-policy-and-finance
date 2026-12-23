@@ -1,43 +1,26 @@
-# Institutional Framework of International Climate Governance
+# Exercise 8B · Who makes climate decisions?
 
-**Researcher:** Seyram Amedede  
-**Research Area:** Climate Governance and Institutional Economics  
-**Tools:** Python, Graphviz, Matplotlib and Seaborn
+Seyram Amedede · Climate governance workshop
 
-## Overview
+![Three treaty bodies, their mandates and first meetings](comparative_governance.svg)
 
-This section examines the institutional architecture of
-international climate governance through reproducible
-Python-generated diagrams and analytical frameworks.
+The conference brings these meetings together. The arrows group sessions by treaty. Each body exercises its own mandate. A Convention Party that has joined Kyoto but has yet to join Paris can participate in COP and CMP decisions and attend the CMA as an observer.
 
-## Objectives
+## Reproduce the figure
 
-- Examine institutional responsibilities and relationships.
-- Compare international climate governing bodies.
-- Analyse decision-making and participation mechanisms.
-- Develop reproducible institutional visualisations.
-- Evaluate institutional implications for developing economies.
+Install [Graphviz](https://graphviz.org/download/) and ensure the dot executable is on your PATH. From this directory run
 
-## Research Frameworks
+```bash
+python -m pip install -r requirements.txt
+python comparative_governance.py
+```
 
-| ID | Framework | Status |
-|---|---|---|
-| 8A | International Climate Governance Structure | Developed |
-| 8B | Comparative COP, CMP and CMA Governance | Developed |
-| 8C | UNFCCC Supporting Institutions | Planned |
-| 8D | Climate Finance Framework | Planned |
-| 8E | NDC Implementation Cycle | Planned |
-| 8F | Industrialisation and CO₂ Emissions | Planned |
+The Python dictionary supplies the labels. The loop generates each branch and exports the [editable DOT file](comparative_governance.gv), [PNG](comparative_governance.png), [SVG](comparative_governance.svg) and [PDF](comparative_governance.pdf).
 
-## Research Methods
+## Treaty sources
 
-- Institutional mapping
-- Comparative policy analysis
-- Graph-based visualisation
-- Computational modelling
+- [Convention, Article 7](https://unfccc.int/sites/default/files/convention_text_with_annexes_english_for_posting.pdf)
+- [Kyoto Protocol, Article 13](https://unfccc.int/resource/docs/convkp/kpeng.html)
+- [Paris Agreement, Article 16](https://unfccc.int/files/essential_background/convention/application/pdf/english_paris_agreement.pdf)
 
-## Navigation
-
-[Return to Climate Governance Project](../README.md)
-
-[Return to Main Portfolio](../../README.md)
+Independent, AI-assisted coursework based on the UN CC:Learn participant guide.
